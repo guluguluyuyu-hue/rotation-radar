@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rotation Radar — Solana Narrative & Long-Tail Tracker</title>
+<meta name="description" content="Turns CoinGecko market and Solana onchain data into a readable narrative-rotation briefing: which Solana sectors are gaining share, which long-tail tokens are moving, and where liquidity is quietly building.">
+<link rel="stylesheet" href="src/styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2314b8a6' stroke-width='1.5'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 3v3M12 12l5-3'/%3E%3C/svg%3E">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <svg class="brand-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v3M12 12l5-3"/></svg>
+    <div>
+      <h1>Rotation Radar</h1>
+      <p>Solana narrative &amp; long-tail tracker</p>
+    </div>
+  </div>
+  <div class="status">
+    <span id="dataMode" class="badge badge-live">● Live data</span>
+    <span id="updatedAt" class="muted">Loading…</span>
+    <button id="refreshBtn" class="btn" type="button">Refresh</button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <h2>Where is Solana money rotating — <em>before</em> it trends?</h2>
+    <p class="lede">One screen that answers three questions: which Solana narratives are gaining market share, which long-tail tokens are moving on real volume, and which DEX pools are heating up onchain. Built on CoinGecko API data, written for people who read markets, not spreadsheets.</p>
+  </section>
+
+  <section class="kpis" id="kpis" aria-label="Key figures">
+    <article class="kpi"><span class="kpi-label">Solana ecosystem market cap</span><strong id="kpiMcap">—</strong><span id="kpiMcapSub" class="muted"></span></article>
+    <article class="kpi"><span class="kpi-label">24h ecosystem volume</span><strong id="kpiVol">—</strong><span id="kpiVolSub" class="muted"></span></article>
+    <article class="kpi"><span class="kpi-label">Rotation leader (24h)</span><strong id="kpiLeader">—</strong><span id="kpiLeaderSub" class="muted"></span></article>
+    <article class="kpi"><span class="kpi-label">Hottest Solana pool (24h txns)</span><strong id="kpiPool">—</strong><span id="kpiPoolSub" class="muted"></span></article>
+  </section>
+
+  <section class="card" id="rotationCard">
+    <div class="card-head">
+      <div><h3>Narrative rotation board</h3><p class="muted">Coin categories ranked by a rotation score that blends 24h market-cap momentum with trading activity. Rising share = capital rotating in.</p></div>
+      <span class="source">Data by CoinGecko API</span>
+    </div>
+    <div class="table-wrap"><table id="rotationTable">
+      <thead><tr><th>#</th><th>Narrative</th><th class="num">Market cap</th><th class="num">24h change</th><th class="num">24h volume</th><th class="num">Turnover</th><th>Rotation</th></tr></thead>
+      <tbody><tr><td colspan="7" class="muted">Loading categories…</td></tr></tbody>
+    </table></div>
+  </section>
+
+  <div class="grid-2">
+    <section class="card">
+      <div class="card-head"><div><h3>Under the radar</h3><p class="muted">Solana-ecosystem tokens outside the top ranks whose 24h volume is unusually high versus their market cap — liquidity arriving before attention.</p></div></div>
+      <ul class="list" id="radarList"><li class="muted">Loading…</li></ul>
+      <span class="source">Data by CoinGecko API</span>
+    </section>
+
+    <section class="card">
+      <div class="card-head"><div><h3>Long-tail movers</h3><p class="muted">Biggest 24h gainers and losers inside the Solana ecosystem, filtered for real volume (≥ $100k) so illiquid spikes don't fake a signal.</p></div></div>
+      <div class="movers">
+        <div><h4 class="up">Gainers</h4><ul class="list" id="gainersList"><li class="muted">Loading…</li></ul></div>
+        <div><h4 class="down">Losers</h4><ul class="list" id="losersList"><li class="muted">Loading…</li></ul></div>
+      </div>
+      <span class="source">Data by CoinGecko API</span>
+    </section>
+  </div>
+
+  <section class="card">
+    <div class="card-head">
+      <div><h3>Solana onchain: trending DEX pools</h3><p class="muted">Live pools on Solana DEXes from CoinGecko's onchain (GeckoTerminal) data — the long tail being born, ranked by the API's trending order.</p></div>
+      <span class="source">Data by CoinGecko API · Onchain / GeckoTerminal</span>
+    </div>
+    <div class="table-wrap"><table id="poolTable">
+      <thead><tr><th>#</th><th>Pool</th><th class="num">Price (USD)</th><th class="num">24h change</th><th class="num">24h volume</th><th class="num">24h txns</th><th class="num">Reserve</th></tr></thead>
+      <tbody><tr><td colspan="7" class="muted">Loading pools…</td></tr></tbody>
+    </table></div>
+  </section>
+
+  <section class="card insight">
+    <div class="card-head">
+      <div><h3>Today's rotation note</h3><p class="muted">An auto-written briefing generated from the numbers above — copy it, post it, share it. This is the media layer of the track: insight people can pass on.</p></div>
+      <button id="copyNote" class="btn btn-accent" type="button">Copy for X</button>
+    </div>
+    <pre id="insightNote" class="note">Generating note…</pre>
+    <span id="copyState" class="muted" role="status"></span>
+  </section>
+</main>
+
+<footer>
+  <p>Rotation Radar — built for the CoinGecko × Superteam “Long Tail” hackathon, Analytics, Data &amp; Media track (Dec 2026). Market and onchain data by <strong>CoinGecko API</strong>. Solana is the home chain of every dataset on this page: ecosystem categories, ecosystem tokens and live Solana DEX pools. Not financial advice.</p>
+</footer>
+
+<script src="src/config.js"></script><!-- optional, git-ignored: sets window.ROTATION_RADAR_CG_KEY; see src/config.example.js -->
+<script src="src/app.js"></script>
+</body>
+</html>

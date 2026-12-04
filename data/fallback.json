@@ -1,0 +1,2651 @@
+{
+ "_note": "Snapshot captured from the public CoinGecko API at build time (Dec 2026). Used ONLY as a labelled fallback when the live API is rate-limited; the UI badges it as 'Snapshot fallback'.",
+ "categories": [
+  {
+   "id": "stablecoins",
+   "name": "Stablecoins",
+   "market_cap": 277131808976.0205,
+   "market_cap_change_24h": -0.17337665203794503,
+   "volume_24h": 138028804759.31
+  },
+  {
+   "id": "usd-stablecoin",
+   "name": "USD Stablecoin",
+   "market_cap": 274174538755.5034,
+   "market_cap_change_24h": -0.2445843038811878,
+   "volume_24h": 137737942136.28748
+  },
+  {
+   "id": "fiat-backed-stablecoin",
+   "name": "Fiat-backed Stablecoin",
+   "market_cap": 265268468401.09174,
+   "market_cap_change_24h": -0.09862297735870683,
+   "volume_24h": 135902701648.99007
+  },
+  {
+   "id": "genius-act-compliant-stablecoin",
+   "name": "GENIUS Act Compliant Stablecoin",
+   "market_cap": 70713632415.36917,
+   "market_cap_change_24h": -0.2721396982658848,
+   "volume_24h": 27483346609.399784
+  },
+  {
+   "id": "mica-compliant-stablecoin",
+   "name": "MiCA-Compliant Stablecoin",
+   "market_cap": 69011636828.4491,
+   "market_cap_change_24h": -0.22854570736767998,
+   "volume_24h": 27498645708.099636
+  },
+  {
+   "id": "real-world-assets-rwa",
+   "name": "Real World Assets (RWA)",
+   "market_cap": 68649355873.31639,
+   "market_cap_change_24h": -1.2460920502203858,
+   "volume_24h": 3467555815.14176
+  },
+  {
+   "id": "decentralized-finance-defi",
+   "name": "Decentralized Finance (DeFi)",
+   "market_cap": 52489469001.78613,
+   "market_cap_change_24h": -0.04397455078048673,
+   "volume_24h": 5847744516.885374
+  },
+  {
+   "id": "coinlist-launchpad",
+   "name": "CoinList Launchpad",
+   "market_cap": 46219863390.67305,
+   "market_cap_change_24h": -4.836751522008944,
+   "volume_24h": 8092080522.435596
+  },
+  {
+   "id": "decentralized-perpetuals",
+   "name": "Perpetuals",
+   "market_cap": 19122120379.23478,
+   "market_cap_change_24h": 0.39958080982350036,
+   "volume_24h": 2169912534.2844796
+  },
+  {
+   "id": "meme-token",
+   "name": "Meme",
+   "market_cap": 18491515431.540695,
+   "market_cap_change_24h": -1.5360589285827757,
+   "volume_24h": 2008639050.6397154
+  },
+  {
+   "id": "artificial-intelligence",
+   "name": "Artificial Intelligence (AI)",
+   "market_cap": 15938271018.147402,
+   "market_cap_change_24h": -1.778103214560246,
+   "volume_24h": 1963710947.845105
+  },
+  {
+   "id": "oracle",
+   "name": "Oracle",
+   "market_cap": 7044252970.046836,
+   "market_cap_change_24h": -1.418389878831417,
+   "volume_24h": 428373164.64443815
+  },
+  {
+   "id": "depin",
+   "name": "DePIN",
+   "market_cap": 6675102707.536075,
+   "market_cap_change_24h": -3.466609198952148,
+   "volume_24h": 503931138.1095574
+  },
+  {
+   "id": "stablecoin-issuer",
+   "name": "Stablecoin Issuer",
+   "market_cap": 4450480283.251742,
+   "market_cap_change_24h": -4.129517388337734,
+   "volume_24h": 716781762.1829724
+  },
+  {
+   "id": "crypto-backed-stablecoin",
+   "name": "Crypto-backed Stablecoin",
+   "market_cap": 4338874074.142276,
+   "market_cap_change_24h": -1.2558343726094927,
+   "volume_24h": 367362250.71334285
+  },
+  {
+   "id": "yield-bearing-stablecoins",
+   "name": "Yield-Bearing Stablecoin",
+   "market_cap": 3185004133.847054,
+   "market_cap_change_24h": 0.05991002408738382,
+   "volume_24h": 71015779.1232952
+  },
+  {
+   "id": "launchpad",
+   "name": "Launchpad",
+   "market_cap": 3170681324.6606674,
+   "market_cap_change_24h": -2.376436295894285,
+   "volume_24h": 353301168.77715087
+  },
+  {
+   "id": "gaming",
+   "name": "Gaming (GameFi)",
+   "market_cap": 2529638166.2894783,
+   "market_cap_change_24h": -3.2111261750785567,
+   "volume_24h": 334493540.3012415
+  },
+  {
+   "id": "us-treasury-backed-stablecoin",
+   "name": "US Treasury-backed Stablecoin",
+   "market_cap": 2384463479.7973366,
+   "market_cap_change_24h": -0.5046761518591784,
+   "volume_24h": 4471615.384977833
+  },
+  {
+   "id": "binance-launchpad",
+   "name": "Binance Launchpad",
+   "market_cap": 1775463614.41347,
+   "market_cap_change_24h": -1.693805593453378,
+   "volume_24h": 342606941.8015853
+  },
+  {
+   "id": "solana-meme-coins",
+   "name": "Solana Meme",
+   "market_cap": 1743048585.48873,
+   "market_cap_change_24h": -2.817052128535439,
+   "volume_24h": 468872947.30503446
+  },
+  {
+   "id": "payment-solutions",
+   "name": "Payment Solutions",
+   "market_cap": 1521355853.9671984,
+   "market_cap_change_24h": -3.158648508154028,
+   "volume_24h": 147357176.60439533
+  },
+  {
+   "id": "algorithmic-stablecoin",
+   "name": "Algorithmic Stablecoin",
+   "market_cap": 1432389012.9308941,
+   "market_cap_change_24h": -0.3533048054582481,
+   "volume_24h": 5880041.867184604
+  },
+  {
+   "id": "liquid-staking",
+   "name": "Liquid Staking",
+   "market_cap": 986317836.2197405,
+   "market_cap_change_24h": -2.2588066190745186,
+   "volume_24h": 469991387.2402697
+  },
+  {
+   "id": "eur-stablecoin",
+   "name": "EUR Stablecoin",
+   "market_cap": 794351446.7056158,
+   "market_cap_change_24h": 1.4106222158409314,
+   "volume_24h": 215967897.5431307
+  },
+  {
+   "id": "ai-agent-launchpad",
+   "name": "AI Agent Launchpad",
+   "market_cap": 693679727.1034105,
+   "market_cap_change_24h": -3.726036626839408,
+   "volume_24h": 115231047.60164952
+  },
+  {
+   "id": "gaming-blockchains",
+   "name": "Gaming Blockchains",
+   "market_cap": 657588127.0412109,
+   "market_cap_change_24h": -5.146501734510702,
+   "volume_24h": 77375516.45694214
+  },
+  {
+   "id": "liquid-staking-governance-tokens",
+   "name": "Liquid Staking Governance Tokens",
+   "market_cap": 606674400.1551217,
+   "market_cap_change_24h": -3.173419388706042,
+   "volume_24h": 86036565.44246852
+  },
+  {
+   "id": "chinese-meme",
+   "name": "Chinese Meme",
+   "market_cap": 573004673.4687445,
+   "market_cap_change_24h": 2.691523746813061,
+   "volume_24h": 16425578.653244385
+  },
+  {
+   "id": "four-meme-ecosystem",
+   "name": "Four.meme Ecosystem (BNB Memes)",
+   "market_cap": 549121023.1085451,
+   "market_cap_change_24h": 3.093730240464168,
+   "volume_24h": 22327694.149569187
+  },
+  {
+   "id": "gaming-utility-token",
+   "name": "Gaming Utility Token",
+   "market_cap": 413803143.3607346,
+   "market_cap_change_24h": -5.1325552661317015,
+   "volume_24h": 109561687.22341418
+  },
+  {
+   "id": "buidlpad-launchpad",
+   "name": "Buidlpad Launchpad",
+   "market_cap": 385805989.3684439,
+   "market_cap_change_24h": 3.1167127426362136,
+   "volume_24h": 32865536.66586499
+  },
+  {
+   "id": "ip-meme",
+   "name": "IP Meme",
+   "market_cap": 385471285.0926767,
+   "market_cap_change_24h": -5.798985177535024,
+   "volume_24h": 118559861.75605518
+  },
+  {
+   "id": "ai-meme-coins",
+   "name": "AI Meme",
+   "market_cap": 278517074.61658585,
+   "market_cap_change_24h": -3.7267755068906694,
+   "volume_24h": 70932946.91063204
+  },
+  {
+   "id": "rub-stablecoin",
+   "name": "RUB Stablecoin",
+   "market_cap": 250266545.0370395,
+   "market_cap_change_24h": 252.2644576191305,
+   "volume_24h": 6181.153039162073
+  },
+  {
+   "id": "echo-launchpad",
+   "name": "Echo Launchpad",
+   "market_cap": 248416966.71765944,
+   "market_cap_change_24h": -1.1665349865093937,
+   "volume_24h": 52154710.242813274
+  },
+  {
+   "id": "gaming-governance-token",
+   "name": "Gaming Governance Token",
+   "market_cap": 246598738.7887062,
+   "market_cap_change_24h": -6.242039265965485,
+   "volume_24h": 81308118.56634231
+  },
+  {
+   "id": "jpy-stablecoin",
+   "name": "JPY Stablecoin",
+   "market_cap": 224992363.10545567,
+   "market_cap_change_24h": -0.43705692365189663,
+   "volume_24h": 513302.3505132802
+  },
+  {
+   "id": "bank-issued-stablecoin",
+   "name": "Bank-Issued Stablecoin",
+   "market_cap": 221058005.8264674,
+   "market_cap_change_24h": 0.11161381386129653,
+   "volume_24h": 591466949.1979424
+  },
+  {
+   "id": "gaming-platform",
+   "name": "Gaming Platform",
+   "market_cap": 178305208.48643413,
+   "market_cap_change_24h": -1.4400317637187352,
+   "volume_24h": 38305487.80501696
+  },
+  {
+   "id": "tokenfi-launchpad",
+   "name": "TokenFi Launchpad",
+   "market_cap": 158417758.63310558,
+   "market_cap_change_24h": -2.0601290445250724,
+   "volume_24h": 14216145.189929381
+  },
+  {
+   "id": "on-chain-gaming",
+   "name": "On-chain Gaming",
+   "market_cap": 146510059.18912414,
+   "market_cap_change_24h": -2.2538557135598367,
+   "volume_24h": 12826776.822106788
+  },
+  {
+   "id": "robinhood-chain-meme",
+   "name": "Robinhood Chain Meme",
+   "market_cap": 136928968.08472154,
+   "market_cap_change_24h": -6.769352232288576,
+   "volume_24h": 28558833.99726422
+  },
+  {
+   "id": "chf-stablecoin",
+   "name": "CHF Stablecoin",
+   "market_cap": 134902136.88783196,
+   "market_cap_change_24h": -0.3010541317343165,
+   "volume_24h": 654833.1816172531
+  },
+  {
+   "id": "base-meme-coins",
+   "name": "Base Meme",
+   "market_cap": 134727473.6023357,
+   "market_cap_change_24h": -4.329052995199963,
+   "volume_24h": 17563820.76160047
+  },
+  {
+   "id": "gaming-marketplace",
+   "name": "Gaming Marketplace",
+   "market_cap": 114275707.31607544,
+   "market_cap_change_24h": -3.83092532244944,
+   "volume_24h": 15556516.20956535
+  },
+  {
+   "id": "bitcoin-meme",
+   "name": "Bitcoin Meme",
+   "market_cap": 103060111.65211031,
+   "market_cap_change_24h": -1.714962412928087,
+   "volume_24h": 458257.76542723854
+  },
+  {
+   "id": "impossible-launchpad",
+   "name": "Impossible Finance Launchpad",
+   "market_cap": 92894624.9497382,
+   "market_cap_change_24h": -5.603781230367547,
+   "volume_24h": 10255511.190507893
+  },
+  {
+   "id": "capital-launchpad",
+   "name": "Capital Launchpad (Kaito)",
+   "market_cap": 81067047.8446875,
+   "market_cap_change_24h": -1.2947045938459822,
+   "volume_24h": 4507069.653613125
+  },
+  {
+   "id": "pons-launchpad",
+   "name": "Pons Launchpad",
+   "market_cap": 78001724.77133751,
+   "market_cap_change_24h": -2.866910473145224,
+   "volume_24h": 21231050.114803474
+  },
+  {
+   "id": "ton-meme-coins",
+   "name": "TON Meme",
+   "market_cap": 71272119.02965479,
+   "market_cap_change_24h": -9.387426711731468,
+   "volume_24h": 9465475.107723864
+  },
+  {
+   "id": "parody-meme-coins",
+   "name": "Parody Meme",
+   "market_cap": 58160017.25757221,
+   "market_cap_change_24h": -3.1203712766138136,
+   "volume_24h": 17559737.269380316
+  },
+  {
+   "id": "tiktok-meme",
+   "name": "TikTok Meme",
+   "market_cap": 48286304.152568474,
+   "market_cap_change_24h": -5.696321059438187,
+   "volume_24h": 14287730.614510292
+  },
+  {
+   "id": "daomaker-ecosystem",
+   "name": "DaoMaker Launchpad",
+   "market_cap": 48270691.17848895,
+   "market_cap_change_24h": -1.86599317471372,
+   "volume_24h": 21220655.280588955
+  },
+  {
+   "id": "bridged-stablecoins",
+   "name": "Bridged Stablecoin",
+   "market_cap": 41926029.583813936,
+   "market_cap_change_24h": -4.278990368011466,
+   "volume_24h": 1320766684.9264743
+  },
+  {
+   "id": "token-2022",
+   "name": "Solana Token-2022",
+   "market_cap": 37352301.599198416,
+   "market_cap_change_24h": -0.3930787219333473,
+   "volume_24h": 674281.0977518831
+  },
+  {
+   "id": "liquid-staking-tokens",
+   "name": "Liquid Staking Tokens",
+   "market_cap": 37056319.04001444,
+   "market_cap_change_24h": 1.1298962451946675,
+   "volume_24h": 360934049.37363523
+  },
+  {
+   "id": "gbp-stablecoin",
+   "name": "GBP Stablecoin",
+   "market_cap": 26124315.16445474,
+   "market_cap_change_24h": 0.49924537095413035,
+   "volume_24h": 477046.633986107
+  },
+  {
+   "id": "poolz-finance-launchpad",
+   "name": "Poolz Finance Launchpad",
+   "market_cap": 24049902.064092636,
+   "market_cap_change_24h": -2.692392145746216,
+   "volume_24h": 1213009.829860725
+  },
+  {
+   "id": "metadao-launchpad",
+   "name": "MetaDAO Launchpad",
+   "market_cap": 23515937.914989244,
+   "market_cap_change_24h": -4.028852819983848,
+   "volume_24h": 132210.35781845544
+  },
+  {
+   "id": "montra-launchpad",
+   "name": "Montra Launchpad",
+   "market_cap": 21987103.86478899,
+   "market_cap_change_24h": 23.793643303475605,
+   "volume_24h": 4343275.496536781
+  },
+  {
+   "id": "long-launchpad",
+   "name": "Long Launchpad",
+   "market_cap": 17201175.070863333,
+   "market_cap_change_24h": -12.865442396270893,
+   "volume_24h": 2747753.6596684013
+  },
+  {
+   "id": "chaingpt-pad",
+   "name": "ChainGPT Launchpad",
+   "market_cap": 15377867.746366784,
+   "market_cap_change_24h": -2.4863396679565097,
+   "volume_24h": 3089178.5426813327
+  },
+  {
+   "id": "sgd-stablecoin",
+   "name": "SGD Stablecoin",
+   "market_cap": 14653692.10697079,
+   "market_cap_change_24h": 0.02329241876169329,
+   "volume_24h": 1859790.6719809074
+  },
+  {
+   "id": "aud-stablecoin",
+   "name": "AUD Stablecoin",
+   "market_cap": 10596739.48038895,
+   "market_cap_change_24h": 26.903626778286526,
+   "volume_24h": 88578.2370451824
+  },
+  {
+   "id": "cookie-launchpad",
+   "name": "Cookie Launchpad",
+   "market_cap": 10293345.224128574,
+   "market_cap_change_24h": -2.7828914095407575,
+   "volume_24h": 1393995.9226062177
+  },
+  {
+   "id": "sui-meme",
+   "name": "Sui Meme",
+   "market_cap": 9351768.021140756,
+   "market_cap_change_24h": -1.2768349442335187,
+   "volume_24h": 1807559.0060146968
+  },
+  {
+   "id": "jupiter-dtf",
+   "name": "Jupiter DTF Launchpad",
+   "market_cap": 7685331.325320505,
+   "market_cap_change_24h": -3.784448824149715,
+   "volume_24h": 756739.997386044
+  },
+  {
+   "id": "commodities-meme",
+   "name": "Commodities Meme",
+   "market_cap": 4984941.313636333,
+   "market_cap_change_24h": -6.124628743573688,
+   "volume_24h": 19799.86901556469
+  },
+  {
+   "id": "paal-ai",
+   "name": "PAAL AI Launchpad",
+   "market_cap": 4877680.127132174,
+   "market_cap_change_24h": -1.564723891835218,
+   "volume_24h": 96775.2890795697
+  },
+  {
+   "id": "cny-stablecoin",
+   "name": "CNY Stablecoin",
+   "market_cap": 4810155.584235244,
+   "market_cap_change_24h": 1.5053451608696355,
+   "volume_24h": 453.27806649141326
+  },
+  {
+   "id": "desci-meme",
+   "name": "Desci Meme",
+   "market_cap": 4479431.206896099,
+   "market_cap_change_24h": -2.956359204714061,
+   "volume_24h": 2130950.9640014693
+  },
+  {
+   "id": "tron-meme",
+   "name": "TRON Meme",
+   "market_cap": 3468170.72108651,
+   "market_cap_change_24h": 4.390448850130274,
+   "volume_24h": 198878.62884543804
+  },
+  {
+   "id": "argus-launchpad",
+   "name": "Argus Launchpad",
+   "market_cap": 3236732.767892425,
+   "market_cap_change_24h": -10.438728116683862,
+   "volume_24h": 1171378.603865734
+  },
+  {
+   "id": "nft-launchpad",
+   "name": "NFT Launchpad",
+   "market_cap": 2956429.4857128803,
+   "market_cap_change_24h": -5.902998229104143,
+   "volume_24h": 4181.86981972708
+  },
+  {
+   "id": "ascend-launchpad",
+   "name": "Ascend Launchpad",
+   "market_cap": 2703491.8255460314,
+   "market_cap_change_24h": -7.281002173383574,
+   "volume_24h": 193698.34502328577
+  },
+  {
+   "id": "country-themed-meme-coins",
+   "name": "Country-Themed Meme",
+   "market_cap": 2149391.7609442375,
+   "market_cap_change_24h": -5.12210887989879,
+   "volume_24h": 4326.488888047167
+  },
+  {
+   "id": "pools-launchpad",
+   "name": "Pools Launchpad",
+   "market_cap": 1901146.451191516,
+   "market_cap_change_24h": -6.554352875461035,
+   "volume_24h": 54196.08123521012
+  },
+  {
+   "id": "camelot-launchpad",
+   "name": "Camelot Launchpad",
+   "market_cap": 1603682.9585125435,
+   "market_cap_change_24h": -2.8828779325599494,
+   "volume_24h": 1167.5232564107298
+  },
+  {
+   "id": "commodity-backed-stablecoin",
+   "name": "Commodity-backed Stablecoin",
+   "market_cap": 1531684.0088694335,
+   "market_cap_change_24h": 0.02106654969114465,
+   "volume_24h": 42801.60351275726
+  },
+  {
+   "id": "idr-stablecoin",
+   "name": "IDR Stablecoin",
+   "market_cap": 998959.3629779398,
+   "market_cap_change_24h": -0.2671550389516686,
+   "volume_24h": 9151.36527723345
+  },
+  {
+   "id": "four-meme-tokenized-stocks-4stock",
+   "name": "Four.Meme Tokenized Stocks (4Stock)",
+   "market_cap": 995823.3658797214,
+   "market_cap_change_24h": -9.421235942140228,
+   "volume_24h": 326577.9414583564
+  },
+  {
+   "id": "krw-stablecoin",
+   "name": "KRW Stablecoin",
+   "market_cap": 855540.4668397136,
+   "market_cap_change_24h": -0.09552461475816541,
+   "volume_24h": 6255.0853723024065
+  },
+  {
+   "id": "mxn-stablecoin",
+   "name": "MXN Stablecoin",
+   "market_cap": 804639.956040705,
+   "market_cap_change_24h": -0.7114063803947455,
+   "volume_24h": 37596.263437190806
+  },
+  {
+   "id": "yoink-fun-launchpad",
+   "name": "Yoink.fun Launchpad",
+   "market_cap": 325656.39228088304,
+   "market_cap_change_24h": 16.395771331029565,
+   "volume_24h": 3997.925149860421
+  },
+  {
+   "id": "kommunitas",
+   "name": "Kommunitas Launchpad",
+   "market_cap": 194256.81854120843,
+   "market_cap_change_24h": -0.6037979539384534,
+   "volume_24h": 6198.264373026867
+  },
+  {
+   "id": "america-fun-launchpad",
+   "name": "America.fun Launchpad",
+   "market_cap": 165697.15353421879,
+   "market_cap_change_24h": 0.7405414517102803,
+   "volume_24h": 25740.503447397412
+  },
+  {
+   "id": "hyperxpad-launchpad",
+   "name": "HyperXpad Launchpad",
+   "market_cap": 41251.16197753249,
+   "market_cap_change_24h": -7.526609764028456,
+   "volume_24h": 552.9661847434452
+  },
+  {
+   "id": "kumbaya-launchpad",
+   "name": "Kumbaya Launchpad",
+   "market_cap": 16443.568797486092,
+   "market_cap_change_24h": 0.43984931652243703,
+   "volume_24h": 1.0643961767259704
+  },
+  {
+   "id": "printr-launchpad",
+   "name": "Printr Launchpad",
+   "market_cap": 12492.787526358821,
+   "market_cap_change_24h": -2.6617313624788324,
+   "volume_24h": 91.27202180537071
+  },
+  {
+   "id": "surge-launchpad",
+   "name": "Surge Launchpad",
+   "market_cap": 10152.288357504729,
+   "market_cap_change_24h": null,
+   "volume_24h": 15.474875793040738
+  },
+  {
+   "id": "try-stablecoins",
+   "name": "TRY Stablecoin",
+   "market_cap": 0.0,
+   "market_cap_change_24h": null,
+   "volume_24h": 0.0
+  },
+  {
+   "id": "bitstarters-launchpad",
+   "name": "BitStarters Launchpad",
+   "market_cap": 0.0,
+   "market_cap_change_24h": null,
+   "volume_24h": 11.54463101228079
+  },
+  {
+   "id": "solana-ecosystem",
+   "name": "Solana Ecosystem",
+   "market_cap": null,
+   "market_cap_change_24h": null,
+   "volume_24h": null
+  },
+  {
+   "id": "ils-stablecoin",
+   "name": "ILS Stablecoin",
+   "market_cap": null,
+   "market_cap_change_24h": null,
+   "volume_24h": null
+  },
+  {
+   "id": "aed-stablecoin",
+   "name": "AED Stablecoin",
+   "market_cap": null,
+   "market_cap_change_24h": null,
+   "volume_24h": null
+  },
+  {
+   "id": "memecore-ecosystem",
+   "name": "MemeCore Ecosystem",
+   "market_cap": null,
+   "market_cap_change_24h": null,
+   "volume_24h": null
+  },
+  {
+   "id": "radardex-launchpad",
+   "name": "RadarDex Launchpad",
+   "market_cap": null,
+   "market_cap_change_24h": null,
+   "volume_24h": null
+  },
+  {
+   "id": "minara-fun-launchpad",
+   "name": "Minara.fun Launchpad",
+   "market_cap": null,
+   "market_cap_change_24h": null,
+   "volume_24h": null
+  },
+  {
+   "id": "hkd-stablecoin",
+   "name": "HKD Stablecoin",
+   "market_cap": null,
+   "market_cap_change_24h": null,
+   "volume_24h": null
+  },
+  {
+   "id": "proof-of-memes-ecosystem",
+   "name": "Proof of Memes Ecosystem",
+   "market_cap": null,
+   "market_cap_change_24h": null,
+   "volume_24h": null
+  }
+ ],
+ "markets": [
+  {
+   "id": "tether",
+   "name": "Tether",
+   "symbol": "usdt",
+   "current_price": 0.998774,
+   "market_cap": 172466196177,
+   "total_volume": 105150419585,
+   "price_change_percentage_24h": -0.01026
+  },
+  {
+   "id": "usd-coin",
+   "name": "USDC",
+   "symbol": "usdc",
+   "current_price": 0.999197,
+   "market_cap": 68251561063,
+   "total_volume": 27207590329,
+   "price_change_percentage_24h": -0.00824
+  },
+  {
+   "id": "solana",
+   "name": "Solana",
+   "symbol": "sol",
+   "current_price": 62.68,
+   "market_cap": 37169373127,
+   "total_volume": 6422423975,
+   "price_change_percentage_24h": -5.78355
+  },
+  {
+   "id": "usds",
+   "name": "USDS",
+   "symbol": "usds",
+   "current_price": 0.999939,
+   "market_cap": 6955993328,
+   "total_volume": 483313645,
+   "price_change_percentage_24h": 0.00067
+  },
+  {
+   "id": "chainlink",
+   "name": "Chainlink",
+   "symbol": "link",
+   "current_price": 8.28,
+   "market_cap": 6346768189,
+   "total_volume": 339319071,
+   "price_change_percentage_24h": -1.6012
+  },
+  {
+   "id": "wrapped-bitcoin",
+   "name": "Wrapped Bitcoin",
+   "symbol": "wbtc",
+   "current_price": 49308,
+   "market_cap": 5782901760,
+   "total_volume": 511204249,
+   "price_change_percentage_24h": -4.29667
+  },
+  {
+   "id": "coinbase-wrapped-btc",
+   "name": "Coinbase Wrapped BTC",
+   "symbol": "cbbtc",
+   "current_price": 49155,
+   "market_cap": 5348375121,
+   "total_volume": 756950440,
+   "price_change_percentage_24h": -4.39951
+  },
+  {
+   "id": "ethena-usde",
+   "name": "Ethena USDe",
+   "symbol": "usde",
+   "current_price": 0.998851,
+   "market_cap": 4811583267,
+   "total_volume": 53664174,
+   "price_change_percentage_24h": -0.01009
+  },
+  {
+   "id": "global-dollar",
+   "name": "Global Dollar",
+   "symbol": "usdg",
+   "current_price": 1.0,
+   "market_cap": 2509036064,
+   "total_volume": 638675818,
+   "price_change_percentage_24h": -0.00867
+  },
+  {
+   "id": "ondo-us-dollar-yield",
+   "name": "Ondo US Dollar Yield",
+   "symbol": "usdy",
+   "current_price": 1.15,
+   "market_cap": 2370876968,
+   "total_volume": 8803227,
+   "price_change_percentage_24h": 0.07574
+  },
+  {
+   "id": "paypal-usd",
+   "name": "PayPal USD",
+   "symbol": "pyusd",
+   "current_price": 1.0,
+   "market_cap": 2251473443,
+   "total_volume": 173362516,
+   "price_change_percentage_24h": 0.01613
+  },
+  {
+   "id": "hashnote-usyc",
+   "name": "Circle USYC",
+   "symbol": "usyc",
+   "current_price": 1.15,
+   "market_cap": 2233908087,
+   "total_volume": 0.0,
+   "price_change_percentage_24h": 0.03858
+  },
+  {
+   "id": "usd1-wlfi",
+   "name": "USD1",
+   "symbol": "usd1",
+   "current_price": 0.998651,
+   "market_cap": 2160096516,
+   "total_volume": 1324057931,
+   "price_change_percentage_24h": -0.01278
+  },
+  {
+   "id": "pax-gold",
+   "name": "PAX Gold",
+   "symbol": "paxg",
+   "current_price": 3752.47,
+   "market_cap": 1678523852,
+   "total_volume": 202952089,
+   "price_change_percentage_24h": 0.29744
+  },
+  {
+   "id": "blackrock-usd-institutional-digital-liquidity-fund",
+   "name": "BlackRock USD Institutional Digital Liquidity Fund",
+   "symbol": "buidl",
+   "current_price": 1.0,
+   "market_cap": 1569859001,
+   "total_volume": 0.0,
+   "price_change_percentage_24h": 0.0
+  },
+  {
+   "id": "open-usd",
+   "name": "Open USD",
+   "symbol": "ousd",
+   "current_price": 0.999333,
+   "market_cap": 1469184070,
+   "total_volume": 3664343,
+   "price_change_percentage_24h": -0.00265
+  },
+  {
+   "id": "aave",
+   "name": "Aave",
+   "symbol": "aave",
+   "current_price": 86.99,
+   "market_cap": 1343604064,
+   "total_volume": 185243638,
+   "price_change_percentage_24h": -2.70143
+  },
+  {
+   "id": "ethena",
+   "name": "Ethena",
+   "symbol": "ena",
+   "current_price": 0.096148,
+   "market_cap": 1297993562,
+   "total_volume": 331999574,
+   "price_change_percentage_24h": -1.06727
+  },
+  {
+   "id": "ethena-staked-usde",
+   "name": "Ethena Staked USDe",
+   "symbol": "susde",
+   "current_price": 1.26,
+   "market_cap": 1016166567,
+   "total_volume": 9138952,
+   "price_change_percentage_24h": 0.01921
+  },
+  {
+   "id": "usdgo",
+   "name": "USDGO",
+   "symbol": "usdgo",
+   "current_price": 0.999906,
+   "market_cap": 955792085,
+   "total_volume": 16802099,
+   "price_change_percentage_24h": -0.01667
+  },
+  {
+   "id": "wrapped-solana",
+   "name": "Wrapped SOL",
+   "symbol": "wsol",
+   "current_price": 62.6,
+   "market_cap": 885821471,
+   "total_volume": 554051687,
+   "price_change_percentage_24h": -5.71448
+  },
+  {
+   "id": "pump-fun",
+   "name": "Pump.fun",
+   "symbol": "pump",
+   "current_price": 0.00251098,
+   "market_cap": 881315822,
+   "total_volume": 95737573,
+   "price_change_percentage_24h": -1.18811
+  },
+  {
+   "id": "jupiter-exchange-solana",
+   "name": "Jupiter",
+   "symbol": "jup",
+   "current_price": 0.220764,
+   "market_cap": 732796313,
+   "total_volume": 58187321,
+   "price_change_percentage_24h": -0.24277
+  },
+  {
+   "id": "superstate-short-duration-us-government-securities-fund-ustb",
+   "name": "Invesco Short Duration US Government Securities Fund",
+   "symbol": "ustb",
+   "current_price": 11.3,
+   "market_cap": 656502174,
+   "total_volume": 0.0,
+   "price_change_percentage_24h": 0.01036
+  },
+  {
+   "id": "render-token",
+   "name": "Render",
+   "symbol": "render",
+   "current_price": 1.16,
+   "market_cap": 644411307,
+   "total_volume": 36794569,
+   "price_change_percentage_24h": -5.03418
+  },
+  {
+   "id": "jito-staked-sol",
+   "name": "Jito Staked SOL",
+   "symbol": "jitosol",
+   "current_price": 82.21,
+   "market_cap": 629186122,
+   "total_volume": 30415535,
+   "price_change_percentage_24h": -5.79998
+  },
+  {
+   "id": "jupiter-perpetuals-liquidity-provider-token",
+   "name": "Jupiter Perpetuals Liquidity Provider Token",
+   "symbol": "jlp",
+   "current_price": 3.36,
+   "market_cap": 615109181,
+   "total_volume": 7882283,
+   "price_change_percentage_24h": -3.08552
+  },
+  {
+   "id": "janus-henderson-anemoy-aaa-clo-fund",
+   "name": "Janus Henderson Anemoy AAA CLO Fund",
+   "symbol": "jaaa",
+   "current_price": 1.059,
+   "market_cap": 612990381,
+   "total_volume": 0.0,
+   "price_change_percentage_24h": 0.01813
+  },
+  {
+   "id": "injective-protocol",
+   "name": "Injective",
+   "symbol": "inj",
+   "current_price": 6.11,
+   "market_cap": 611008319,
+   "total_volume": 112978601,
+   "price_change_percentage_24h": 0.2081
+  },
+  {
+   "id": "syrupusdc",
+   "name": "syrupUSDC",
+   "symbol": "syrupusdc",
+   "current_price": 1.19,
+   "market_cap": 591736567,
+   "total_volume": 4327588,
+   "price_change_percentage_24h": 0.0031
+  },
+  {
+   "id": "binance-staked-sol",
+   "name": "Binance Staked SOL",
+   "symbol": "bnsol",
+   "current_price": 71.54,
+   "market_cap": 577421018,
+   "total_volume": 3357716,
+   "price_change_percentage_24h": -5.64734
+  },
+  {
+   "id": "euro-coin",
+   "name": "EURC",
+   "symbol": "eurc",
+   "current_price": 1.082,
+   "market_cap": 503288820,
+   "total_volume": 41708109,
+   "price_change_percentage_24h": 0.1239
+  },
+  {
+   "id": "pancakeswap-token",
+   "name": "PancakeSwap",
+   "symbol": "cake",
+   "current_price": 1.37,
+   "market_cap": 435325075,
+   "total_volume": 46104039,
+   "price_change_percentage_24h": -2.98124
+  },
+  {
+   "id": "payfi-strategy-token-usdc",
+   "name": "PayFi Strategy Token USDC",
+   "symbol": "pstusdc",
+   "current_price": 1.15,
+   "market_cap": 411722793,
+   "total_volume": 118795,
+   "price_change_percentage_24h": 0.01388
+  },
+  {
+   "id": "sofiusd",
+   "name": "SoFiUSD",
+   "symbol": "sofid",
+   "current_price": 0.9993,
+   "market_cap": 404208260,
+   "total_volume": 154493356,
+   "price_change_percentage_24h": -0.01387
+  },
+  {
+   "id": "ignition-fbtc",
+   "name": "Function FBTC",
+   "symbol": "fbtc",
+   "current_price": 49186,
+   "market_cap": 402144118,
+   "total_volume": 2070319,
+   "price_change_percentage_24h": -4.52411
+  },
+  {
+   "id": "susdai",
+   "name": "Staked USDai",
+   "symbol": "susdai",
+   "current_price": 1.13,
+   "market_cap": 399012063,
+   "total_volume": 1222073,
+   "price_change_percentage_24h": -0.04563
+  },
+  {
+   "id": "hastra-prime",
+   "name": "Hastra PRIME",
+   "symbol": "prime",
+   "current_price": 1.073,
+   "market_cap": 359137069,
+   "total_volume": 5315761,
+   "price_change_percentage_24h": 0.06021
+  },
+  {
+   "id": "pyth-network",
+   "name": "Pyth Network",
+   "symbol": "pyth",
+   "current_price": 0.04278592,
+   "market_cap": 336937346,
+   "total_volume": 18789295,
+   "price_change_percentage_24h": -2.26357
+  },
+  {
+   "id": "raydium",
+   "name": "Raydium",
+   "symbol": "ray",
+   "current_price": 1.21,
+   "market_cap": 325840547,
+   "total_volume": 26935981,
+   "price_change_percentage_24h": -3.62942
+  },
+  {
+   "id": "re-protocol-reusd",
+   "name": "Re Protocol reUSD",
+   "symbol": "reusd",
+   "current_price": 1.12,
+   "market_cap": 322214338,
+   "total_volume": 4116182,
+   "price_change_percentage_24h": 0.0564
+  },
+  {
+   "id": "ousg",
+   "name": "Ondo Short-Term U.S. Government Bond Fund",
+   "symbol": "ousg",
+   "current_price": 117.49,
+   "market_cap": 318110408,
+   "total_volume": 0.0,
+   "price_change_percentage_24h": 0.01042
+  },
+  {
+   "id": "usdtb",
+   "name": "USDtb",
+   "symbol": "usdtb",
+   "current_price": 0.998821,
+   "market_cap": 317652792,
+   "total_volume": 1290781,
+   "price_change_percentage_24h": 0.00221
+  },
+  {
+   "id": "drift-staked-sol",
+   "name": "Drift Staked SOL",
+   "symbol": "dsol",
+   "current_price": 128.92,
+   "market_cap": 294395677,
+   "total_volume": 0.0,
+   "price_change_percentage_24h": null
+  },
+  {
+   "id": "jupiter-staked-sol",
+   "name": "Jupiter Staked SOL",
+   "symbol": "jupsol",
+   "current_price": 76.54,
+   "market_cap": 292528433,
+   "total_volume": 2080913,
+   "price_change_percentage_24h": -5.77041
+  },
+  {
+   "id": "solv-btc",
+   "name": "Solv Protocol BTC",
+   "symbol": "solvbtc",
+   "current_price": 49075,
+   "market_cap": 286493621,
+   "total_volume": 50840,
+   "price_change_percentage_24h": -4.54576
+  },
+  {
+   "id": "onyc",
+   "name": "OnRe Tokenized Reinsurance",
+   "symbol": "onyc",
+   "current_price": 1.17,
+   "market_cap": 260206806,
+   "total_volume": 6889525,
+   "price_change_percentage_24h": -7e-05
+  },
+  {
+   "id": "world-liberty-financial",
+   "name": "World Liberty Financial",
+   "symbol": "wlfi",
+   "current_price": 0.00975404,
+   "market_cap": 260169940,
+   "total_volume": 83134986,
+   "price_change_percentage_24h": -14.98153
+  },
+  {
+   "id": "apxusd",
+   "name": "apxUSD",
+   "symbol": "apxusd",
+   "current_price": 0.905134,
+   "market_cap": 252178311,
+   "total_volume": 3927884,
+   "price_change_percentage_24h": -4.37934
+  },
+  {
+   "id": "starknet",
+   "name": "Starknet",
+   "symbol": "strk",
+   "current_price": 0.0317444,
+   "market_cap": 250966358,
+   "total_volume": 220736182,
+   "price_change_percentage_24h": -19.82365
+  },
+  {
+   "id": "spx6900",
+   "name": "SPX6900",
+   "symbol": "spx",
+   "current_price": 0.257418,
+   "market_cap": 239652474,
+   "total_volume": 5875406,
+   "price_change_percentage_24h": 0.68908
+  },
+  {
+   "id": "pudgy-penguins",
+   "name": "Pudgy Penguins",
+   "symbol": "pengu",
+   "current_price": 0.00378631,
+   "market_cap": 238008923,
+   "total_volume": 74160963,
+   "price_change_percentage_24h": -3.19226
+  },
+  {
+   "id": "official-trump",
+   "name": "Official Trump",
+   "symbol": "trump",
+   "current_price": 0.782229,
+   "market_cap": 229871963,
+   "total_volume": 138091783,
+   "price_change_percentage_24h": -2.26805
+  },
+  {
+   "id": "lombard-staked-btc",
+   "name": "Lombard BTC",
+   "symbol": "lbtc",
+   "current_price": 49351,
+   "market_cap": 229757224,
+   "total_volume": 3483507,
+   "price_change_percentage_24h": -4.28364
+  },
+  {
+   "id": "hastra-wrapped-ylds",
+   "name": "Hastra Wrapped YLDS",
+   "symbol": "wylds",
+   "current_price": 0.999125,
+   "market_cap": 227058003,
+   "total_volume": 0.0,
+   "price_change_percentage_24h": null
+  },
+  {
+   "id": "olympus",
+   "name": "Olympus",
+   "symbol": "ohm",
+   "current_price": 14.74,
+   "market_cap": 219188558,
+   "total_volume": 576663,
+   "price_change_percentage_24h": -0.40821
+  },
+  {
+   "id": "dfdv-staked-sol",
+   "name": "DFDV Staked SOL",
+   "symbol": "dfdvsol",
+   "current_price": 116.55,
+   "market_cap": 215565946,
+   "total_volume": 0.0,
+   "price_change_percentage_24h": null
+  },
+  {
+   "id": "grass",
+   "name": "Grass",
+   "symbol": "grass",
+   "current_price": 0.289387,
+   "market_cap": 212387235,
+   "total_volume": 21851068,
+   "price_change_percentage_24h": -8.53786
+  },
+  {
+   "id": "virtual-protocol",
+   "name": "Virtuals Protocol",
+   "symbol": "virtual",
+   "current_price": 0.308359,
+   "market_cap": 203019145,
+   "total_volume": 25966572,
+   "price_change_percentage_24h": -5.91348
+  },
+  {
+   "id": "usx",
+   "name": "USX",
+   "symbol": "usx",
+   "current_price": 0.998945,
+   "market_cap": 187443135,
+   "total_volume": 203921,
+   "price_change_percentage_24h": -0.02158
+  },
+  {
+   "id": "societe-generale-forge-eurcv",
+   "name": "EUR CoinVertible",
+   "symbol": "eurcv",
+   "current_price": 1.082,
+   "market_cap": 184939493,
+   "total_volume": 152969811,
+   "price_change_percentage_24h": 0.06781
+  },
+  {
+   "id": "bonk",
+   "name": "Bonk",
+   "symbol": "bonk",
+   "current_price": 1.96e-06,
+   "market_cap": 172358767,
+   "total_volume": 25142527,
+   "price_change_percentage_24h": -2.05513
+  },
+  {
+   "id": "gate-wrapped-btc",
+   "name": "Gate Wrapped BTC",
+   "symbol": "gtbtc",
+   "current_price": 49432,
+   "market_cap": 171219732,
+   "total_volume": 33351,
+   "price_change_percentage_24h": -3.94089
+  },
+  {
+   "id": "nest-blackopal-liquidstone-ii-vault",
+   "name": "Nest BlackOpal LiquidStone II Vault",
+   "symbol": "nopal",
+   "current_price": 1.12,
+   "market_cap": 169976011,
+   "total_volume": 0.0,
+   "price_change_percentage_24h": 0.02532
+  },
+  {
+   "id": "tbtc",
+   "name": "tBTC",
+   "symbol": "tbtc",
+   "current_price": 49147,
+   "market_cap": 162970627,
+   "total_volume": 24152595,
+   "price_change_percentage_24h": -4.51263
+  },
+  {
+   "id": "backpack",
+   "name": "Backpack",
+   "symbol": "bp",
+   "current_price": 0.63918,
+   "market_cap": 159793877,
+   "total_volume": 4891854,
+   "price_change_percentage_24h": -9.44114
+  },
+  {
+   "id": "agora-dollar",
+   "name": "AUSD",
+   "symbol": "ausd",
+   "current_price": 0.99844,
+   "market_cap": 151177780,
+   "total_volume": 6881163,
+   "price_change_percentage_24h": -0.02691
+  },
+  {
+   "id": "soon-2",
+   "name": "SOON",
+   "symbol": "soon",
+   "current_price": 0.23106,
+   "market_cap": 150236020,
+   "total_volume": 9478801,
+   "price_change_percentage_24h": -1.46246
+  },
+  {
+   "id": "zebec-network",
+   "name": "Zebec Network",
+   "symbol": "zbcn",
+   "current_price": 0.00145604,
+   "market_cap": 145602437,
+   "total_volume": 8869520,
+   "price_change_percentage_24h": -3.447
+  },
+  {
+   "id": "geodnet",
+   "name": "Geodnet",
+   "symbol": "geod",
+   "current_price": 0.184181,
+   "market_cap": 138988498,
+   "total_volume": 821981,
+   "price_change_percentage_24h": -1.47238
+  },
+  {
+   "id": "msol",
+   "name": "Marinade Staked SOL",
+   "symbol": "msol",
+   "current_price": 88.85,
+   "market_cap": 138482436,
+   "total_volume": 5286431,
+   "price_change_percentage_24h": -5.69025
+  },
+  {
+   "id": "dogwifcoin",
+   "name": "dogwifhat",
+   "symbol": "wif",
+   "current_price": 0.136624,
+   "market_cap": 136477229,
+   "total_volume": 54811294,
+   "price_change_percentage_24h": 3.86474
+  },
+  {
+   "id": "cash-4",
+   "name": "CASH",
+   "symbol": "cash",
+   "current_price": 0.998944,
+   "market_cap": 135123188,
+   "total_volume": 1484151,
+   "price_change_percentage_24h": 0.0088
+  },
+  {
+   "id": "kamino",
+   "name": "Kamino",
+   "symbol": "kmno",
+   "current_price": 0.02077804,
+   "market_cap": 127628420,
+   "total_volume": 5444900,
+   "price_change_percentage_24h": -2.76195
+  },
+  {
+   "id": "collector-crypt",
+   "name": "Collector Crypt",
+   "symbol": "cards",
+   "current_price": 0.141141,
+   "market_cap": 126669226,
+   "total_volume": 5786639,
+   "price_change_percentage_24h": -3.95725
+  },
+  {
+   "id": "nvidia-xstock",
+   "name": "NVIDIA xStock",
+   "symbol": "nvdax",
+   "current_price": 139.48,
+   "market_cap": 125932663,
+   "total_volume": 16435660,
+   "price_change_percentage_24h": -6.64958
+  },
+  {
+   "id": "zama",
+   "name": "Zama",
+   "symbol": "zama",
+   "current_price": 0.050174,
+   "market_cap": 123228707,
+   "total_volume": 8943161,
+   "price_change_percentage_24h": 0.16562
+  },
+  {
+   "id": "apyusd",
+   "name": "apyUSD",
+   "symbol": "apyusd",
+   "current_price": 1.33,
+   "market_cap": 121976746,
+   "total_volume": 1461574,
+   "price_change_percentage_24h": -2.81542
+  },
+  {
+   "id": "socean-staked-sol",
+   "name": "Sanctum Infinity",
+   "symbol": "inf",
+   "current_price": 91.78,
+   "market_cap": 114998476,
+   "total_volume": 81903,
+   "price_change_percentage_24h": -5.7012
+  },
+  {
+   "id": "hastra-auto",
+   "name": "Hastra AUTO",
+   "symbol": "auto",
+   "current_price": 1.04,
+   "market_cap": 113642506,
+   "total_volume": 529520,
+   "price_change_percentage_24h": 0.03031
+  },
+  {
+   "id": "swissborg",
+   "name": "SwissBorg",
+   "symbol": "borg",
+   "current_price": 0.115547,
+   "market_cap": 113358103,
+   "total_volume": 334600,
+   "price_change_percentage_24h": -4.76628
+  },
+  {
+   "id": "instadapp",
+   "name": "Fluid",
+   "symbol": "fluid",
+   "current_price": 1.32,
+   "market_cap": 110615710,
+   "total_volume": 1243343,
+   "price_change_percentage_24h": 1.10662
+  },
+  {
+   "id": "tether-gold-tokens",
+   "name": "Tether Gold Tokens",
+   "symbol": "xaut0",
+   "current_price": 3749.75,
+   "market_cap": 106926752,
+   "total_volume": 4404154,
+   "price_change_percentage_24h": 0.53714
+  },
+  {
+   "id": "phantom-staked-sol",
+   "name": "Phantom Staked SOL",
+   "symbol": "psol",
+   "current_price": 69.45,
+   "market_cap": 103787469,
+   "total_volume": 41793,
+   "price_change_percentage_24h": -5.629
+  },
+  {
+   "id": "omnibridge-bridged-zcash-solana",
+   "name": "OmniBridge Bridged Zcash (Solana)",
+   "symbol": "zec",
+   "current_price": 936.48,
+   "market_cap": 101988211,
+   "total_volume": 60320570,
+   "price_change_percentage_24h": 3.92136
+  },
+  {
+   "id": "jito-governance-token",
+   "name": "Jito",
+   "symbol": "jto",
+   "current_price": 0.183754,
+   "market_cap": 101284986,
+   "total_volume": 18695272,
+   "price_change_percentage_24h": -10.55799
+  },
+  {
+   "id": "basic-attention-token",
+   "name": "Basic Attention",
+   "symbol": "bat",
+   "current_price": 0.066079,
+   "market_cap": 98835605,
+   "total_volume": 9461575,
+   "price_change_percentage_24h": -6.1932
+  },
+  {
+   "id": "strategy-pp-variable-xstock",
+   "name": "Strategy PP Variable xStock",
+   "symbol": "strcx",
+   "current_price": 89.89,
+   "market_cap": 95714212,
+   "total_volume": 244647,
+   "price_change_percentage_24h": -4.33183
+  },
+  {
+   "id": "circle-xstock",
+   "name": "Circle xStock",
+   "symbol": "crclx",
+   "current_price": 45.02,
+   "market_cap": 93836563,
+   "total_volume": 8673629,
+   "price_change_percentage_24h": -0.30754
+  },
+  {
+   "id": "wrapped-savings-rusd",
+   "name": "Wrapped Savings rUSD",
+   "symbol": "wsrusd",
+   "current_price": 1.11,
+   "market_cap": 93764160,
+   "total_volume": 0.0,
+   "price_change_percentage_24h": 0.01597
+  },
+  {
+   "id": "allunity-chf",
+   "name": "AllUnity CHF",
+   "symbol": "chfau",
+   "current_price": 1.17,
+   "market_cap": 89914711,
+   "total_volume": 3862.2,
+   "price_change_percentage_24h": -0.33012
+  },
+  {
+   "id": "frax-usd",
+   "name": "Frax USD",
+   "symbol": "frxusd",
+   "current_price": 0.999987,
+   "market_cap": 87901408,
+   "total_volume": 6780273,
+   "price_change_percentage_24h": 0.0128
+  },
+  {
+   "id": "usd-infra",
+   "name": "USD.infra",
+   "symbol": "usd.infra",
+   "current_price": 0.996872,
+   "market_cap": 86766172,
+   "total_volume": 996092,
+   "price_change_percentage_24h": 0.02925
+  },
+  {
+   "id": "yzy",
+   "name": "YZY",
+   "symbol": "yzy",
+   "current_price": 0.287941,
+   "market_cap": 86083956,
+   "total_volume": 1273.48,
+   "price_change_percentage_24h": -0.01053
+  },
+  {
+   "id": "chiliz",
+   "name": "Chiliz",
+   "symbol": "chz",
+   "current_price": 0.00805479,
+   "market_cap": 85731087,
+   "total_volume": 23215667,
+   "price_change_percentage_24h": -2.28624
+  },
+  {
+   "id": "meteora",
+   "name": "Meteora",
+   "symbol": "met",
+   "current_price": 0.149859,
+   "market_cap": 85713234,
+   "total_volume": 7536183,
+   "price_change_percentage_24h": -3.84465
+  },
+  {
+   "id": "sp500-xstock",
+   "name": "SP500 xStock",
+   "symbol": "spyx",
+   "current_price": 729.13,
+   "market_cap": 82596216,
+   "total_volume": 5911832,
+   "price_change_percentage_24h": -1.10875
+  },
+  {
+   "id": "the-vault-staked-sol",
+   "name": "The Vault Staked SOL",
+   "symbol": "vsol",
+   "current_price": 74.08,
+   "market_cap": 81330008,
+   "total_volume": 861.47,
+   "price_change_percentage_24h": -5.6357
+  },
+  {
+   "id": "nasdaq-xstock",
+   "name": "Nasdaq xStock",
+   "symbol": "qqqx",
+   "current_price": 657.26,
+   "market_cap": 81221929,
+   "total_volume": 1711599,
+   "price_change_percentage_24h": -1.93447
+  },
+  {
+   "id": "debridge",
+   "name": "deBridge",
+   "symbol": "dbr",
+   "current_price": 0.01241096,
+   "market_cap": 81072552,
+   "total_volume": 3654750,
+   "price_change_percentage_24h": -2.9257
+  }
+ ],
+ "pools": [
+  {
+   "id": "solana_JDr2NLW1FArFFxUGpz39xiz7mfWiVqZd8zgxWD4gHEry",
+   "type": "pool",
+   "attributes": {
+    "name": "BB84 / SOL",
+    "base_token_price_usd": "0.000176950716556237625048670837080011053197672145379426741976824049",
+    "price_change_percentage": {
+     "m5": "3.838",
+     "m15": "-0.105",
+     "m30": "3.965",
+     "h1": "3.679",
+     "h6": "-16.684",
+     "h24": "-19.25"
+    },
+    "volume_usd": {
+     "m5": "74.7981789559",
+     "m15": "154.2771348475",
+     "m30": "167.434854614",
+     "h1": "188.6365655619",
+     "h6": "4593.7522045545",
+     "h24": "46919.0786198752"
+    },
+    "transactions": {
+     "m5": {
+      "buys": 1,
+      "sells": 1,
+      "buyers": 1,
+      "sellers": 1,
+      "unique_traders": 2
+     },
+     "m15": {
+      "buys": 3,
+      "sells": 1,
+      "buyers": 3,
+      "sellers": 1,
+      "unique_traders": 3
+     },
+     "m30": {
+      "buys": 4,
+      "sells": 2,
+      "buyers": 4,
+      "sellers": 2,
+      "unique_traders": 5
+     },
+     "h1": {
+      "buys": 4,
+      "sells": 4,
+      "buyers": 4,
+      "sellers": 4,
+      "unique_traders": 7
+     },
+     "h6": {
+      "buys": 38,
+      "sells": 48,
+      "buyers": 29,
+      "sellers": 38,
+      "unique_traders": 60
+     },
+     "h24": {
+      "buys": 2399,
+      "sells": 844,
+      "buyers": 2295,
+      "sellers": 760,
+      "unique_traders": 2729
+     }
+    },
+    "reserve_in_usd": "34190.6497"
+   }
+  },
+  {
+   "id": "solana_cb4GFRgEitfu5qtxfRMiqzsaVPwgbD3HEor4cs2jFpn",
+   "type": "pool",
+   "attributes": {
+    "name": "QI / SOL",
+    "base_token_price_usd": "0.00094950412341290713063302135446280552940183677744466482149037157",
+    "price_change_percentage": {
+     "m5": "-1.52",
+     "m15": "0.497",
+     "m30": "2.282",
+     "h1": "3.221",
+     "h6": "-20.948",
+     "h24": "-50.6"
+    },
+    "volume_usd": {
+     "m5": "1383.9309682115",
+     "m15": "5857.3281611807",
+     "m30": "10517.2326968249",
+     "h1": "33394.9940730721",
+     "h6": "264752.792147603",
+     "h24": "1704006.38726389"
+    },
+    "transactions": {
+     "m5": {
+      "buys": 13,
+      "sells": 15,
+      "buyers": 11,
+      "sellers": 13,
+      "unique_traders": 22
+     },
+     "m15": {
+      "buys": 43,
+      "sells": 74,
+      "buyers": 29,
+      "sellers": 54,
+      "unique_traders": 77
+     },
+     "m30": {
+      "buys": 94,
+      "sells": 160,
+      "buyers": 62,
+      "sellers": 111,
+      "unique_traders": 157
+     },
+     "h1": {
+      "buys": 367,
+      "sells": 392,
+      "buyers": 201,
+      "sellers": 245,
+      "unique_traders": 383
+     },
+     "h6": {
+      "buys": 2356,
+      "sells": 2259,
+      "buyers": 881,
+      "sellers": 1181,
+      "unique_traders": 1636
+     },
+     "h24": {
+      "buys": 15452,
+      "sells": 13827,
+      "buyers": 4220,
+      "sellers": 4900,
+      "unique_traders": 6680
+     }
+    },
+    "reserve_in_usd": "106082.8801"
+   }
+  },
+  {
+   "id": "solana_3qCiZdvg6GeU9jr3f57het9FDVuKej4zv5ZeJhmDmpXL",
+   "type": "pool",
+   "attributes": {
+    "name": "Pois / SOL",
+    "base_token_price_usd": "0.00193097863898992196185009535290386623093922870681964946425434899",
+    "price_change_percentage": {
+     "m5": "-2.161",
+     "m15": "-1.842",
+     "m30": "4.146",
+     "h1": "-3.876",
+     "h6": "-35.633",
+     "h24": "128.887"
+    },
+    "volume_usd": {
+     "m5": "5621.8764051623",
+     "m15": "20615.0061563345",
+     "m30": "38099.496257096",
+     "h1": "128978.177531052",
+     "h6": "1039939.75548266",
+     "h24": "3354750.27606841"
+    },
+    "transactions": {
+     "m5": {
+      "buys": 41,
+      "sells": 42,
+      "buyers": 25,
+      "sellers": 33,
+      "unique_traders": 55
+     },
+     "m15": {
+      "buys": 175,
+      "sells": 131,
+      "buyers": 94,
+      "sellers": 105,
+      "unique_traders": 186
+     },
+     "m30": {
+      "buys": 350,
+      "sells": 303,
+      "buyers": 195,
+      "sellers": 223,
+      "unique_traders": 376
+     },
+     "h1": {
+      "buys": 878,
+      "sells": 796,
+      "buyers": 458,
+      "sellers": 495,
+      "unique_traders": 797
+     },
+     "h6": {
+      "buys": 11658,
+      "sells": 7875,
+      "buyers": 3846,
+      "sellers": 3512,
+      "unique_traders": 5254
+     },
+     "h24": {
+      "buys": 39799,
+      "sells": 26603,
+      "buyers": 9795,
+      "sellers": 8286,
+      "unique_traders": 11733
+     }
+    },
+    "reserve_in_usd": "123221.4522"
+   }
+  },
+  {
+   "id": "solana_6QBZTrQjWFe5o57yVivdHbjizXoWRV4pw5nZ9iCSgBby",
+   "type": "pool",
+   "attributes": {
+    "name": "Jesus / SOL",
+    "base_token_price_usd": "0.0008653428953774549975217554481999955514183512803402926500444938",
+    "price_change_percentage": {
+     "m5": "1.828",
+     "m15": "6.895",
+     "m30": "1.929",
+     "h1": "-12.275",
+     "h6": "86.418",
+     "h24": "3141.565"
+    },
+    "volume_usd": {
+     "m5": "9923.0380910376",
+     "m15": "38400.5162438187",
+     "m30": "91587.4441187443",
+     "h1": "280619.212507158",
+     "h6": "1708913.31657619",
+     "h24": "4007155.98645496"
+    },
+    "transactions": {
+     "m5": {
+      "buys": 148,
+      "sells": 100,
+      "buyers": 91,
+      "sellers": 66,
+      "unique_traders": 150
+     },
+     "m15": {
+      "buys": 586,
+      "sells": 388,
+      "buyers": 297,
+      "sellers": 237,
+      "unique_traders": 454
+     },
+     "m30": {
+      "buys": 1365,
+      "sells": 850,
+      "buyers": 606,
+      "sellers": 504,
+      "unique_traders": 926
+     },
+     "h1": {
+      "buys": 3778,
+      "sells": 2638,
+      "buyers": 1423,
+      "sellers": 1358,
+      "unique_traders": 2184
+     },
+     "h6": {
+      "buys": 20251,
+      "sells": 16513,
+      "buyers": 5675,
+      "sellers": 5161,
+      "unique_traders": 7549
+     },
+     "h24": {
+      "buys": 49562,
+      "sells": 39004,
+      "buyers": 10883,
+      "sellers": 9380,
+      "unique_traders": 12834
+     }
+    },
+    "reserve_in_usd": "71451.6785"
+   }
+  },
+  {
+   "id": "solana_HcnmUwDt3bFLAQSyBbkaw7rN72KGH1pd6UnjxYjGiqjN",
+   "type": "pool",
+   "attributes": {
+    "name": "QEPE / SOL",
+    "base_token_price_usd": "0.000602476268759923866606302407381918916614266690324051646743929043",
+    "price_change_percentage": {
+     "m5": "-17.178",
+     "m15": "-14.006",
+     "m30": "-27.886",
+     "h1": "-48.64",
+     "h6": "-69.51",
+     "h24": "121.265"
+    },
+    "volume_usd": {
+     "m5": "5563.3425988634",
+     "m15": "12268.4571907103",
+     "m30": "33696.5648526444",
+     "h1": "75720.7655354387",
+     "h6": "867046.530305242",
+     "h24": "3915619.54820329"
+    },
+    "transactions": {
+     "m5": {
+      "buys": 762,
+      "sells": 101,
+      "buyers": 351,
+      "sellers": 60,
+      "unique_traders": 387
+     },
+     "m15": {
+      "buys": 2724,
+      "sells": 320,
+      "buyers": 902,
+      "sellers": 114,
+      "unique_traders": 956
+     },
+     "m30": {
+      "buys": 5726,
+      "sells": 720,
+      "buyers": 1773,
+      "sellers": 245,
+      "unique_traders": 1870
+     },
+     "h1": {
+      "buys": 11361,
+      "sells": 1747,
+      "buyers": 3379,
+      "sellers": 482,
+      "unique_traders": 3582
+     },
+     "h6": {
+      "buys": 60785,
+      "sells": 15671,
+      "buyers": 9951,
+      "sellers": 2890,
+      "unique_traders": 10374
+     },
+     "h24": {
+      "buys": 222695,
+      "sells": 69170,
+      "buyers": 14743,
+      "sellers": 8355,
+      "unique_traders": 14803
+     }
+    },
+    "reserve_in_usd": "56029.4741"
+   }
+  },
+  {
+   "id": "solana_DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+   "type": "pool",
+   "attributes": {
+    "name": "FIONA / SOL",
+    "base_token_price_usd": "0.000625190825873912107665056466202250931055267132256490877517688365",
+    "price_change_percentage": {
+     "m5": "-1.322",
+     "m15": "-0.395",
+     "m30": "-1.09",
+     "h1": "2.286",
+     "h6": "16.238",
+     "h24": "30.351"
+    },
+    "volume_usd": {
+     "m5": "277.7810826213",
+     "m15": "902.732486447",
+     "m30": "4204.7946322172",
+     "h1": "9061.7503150424",
+     "h6": "165065.038201869",
+     "h24": "366813.743722727"
+    },
+    "transactions": {
+     "m5": {
+      "buys": 3,
+      "sells": 6,
+      "buyers": 3,
+      "sellers": 6,
+      "unique_traders": 9
+     },
+     "m15": {
+      "buys": 13,
+      "sells": 12,
+      "buyers": 13,
+      "sellers": 12,
+      "unique_traders": 25
+     },
+     "m30": {
+      "buys": 46,
+      "sells": 63,
+      "buyers": 37,
+      "sellers": 46,
+      "unique_traders": 73
+     },
+     "h1": {
+      "buys": 118,
+      "sells": 115,
+      "buyers": 71,
+      "sellers": 72,
+      "unique_traders": 117
+     },
+     "h6": {
+      "buys": 1360,
+      "sells": 1439,
+      "buyers": 498,
+      "sellers": 489,
+      "unique_traders": 756
+     },
+     "h24": {
+      "buys": 3331,
+      "sells": 3422,
+      "buyers": 954,
+      "sellers": 986,
+      "unique_traders": 1396
+     }
+    },
+    "reserve_in_usd": "88652.0434"
+   }
+  },
+  {
+   "id": "solana_4TKzNPcoy1mJDvEfGEemWJDS3bffyFBps8qANxprs8bo",
+   "type": "pool",
+   "attributes": {
+    "name": "SQI / SOL",
+    "base_token_price_usd": "0.000073957454752175087810494934653206870189544539138842626854127172",
+    "price_change_percentage": {
+     "m5": "2.833",
+     "m15": "35.025",
+     "m30": "27.394",
+     "h1": "-2.199",
+     "h6": "-47.114",
+     "h24": "-46.947"
+    },
+    "volume_usd": {
+     "m5": "718.4609002237",
+     "m15": "2722.8456691762",
+     "m30": "4005.8053513384",
+     "h1": "9332.0297508541",
+     "h6": "121830.937247883",
+     "h24": "561344.954146165"
+    },
+    "transactions": {
+     "m5": {
+      "buys": 8,
+      "sells": 7,
+      "buyers": 7,
+      "sellers": 7,
+      "unique_traders": 13
+     },
+     "m15": {
+      "buys": 31,
+      "sells": 26,
+      "buyers": 22,
+      "sellers": 26,
+      "unique_traders": 46
+     },
+     "m30": {
+      "buys": 66,
+      "sells": 55,
+      "buyers": 51,
+      "sellers": 48,
+      "unique_traders": 88
+     },
+     "h1": {
+      "buys": 141,
+      "sells": 99,
+      "buyers": 97,
+      "sellers": 85,
+      "unique_traders": 154
+     },
+     "h6": {
+      "buys": 1593,
+      "sells": 1078,
+      "buyers": 674,
+      "sellers": 652,
+      "unique_traders": 1003
+     },
+     "h24": {
+      "buys": 8163,
+      "sells": 4269,
+      "buyers": 2896,
+      "sellers": 2015,
+      "unique_traders": 3357
+     }
+    },
+    "reserve_in_usd": "17469.3348"
+   }
+  },
+  {
+   "id": "solana_FnzKY6x7entQ1eR3D225dQyT7ybfka4PskBMQhb8L3CC",
+   "type": "pool",
+   "attributes": {
+    "name": "ANSEM / SOL",
+    "base_token_price_usd": "0.0167955455064497662378537854046196617194633643712551355049193494",
+    "price_change_percentage": {
+     "m5": "-0.689",
+     "m15": "-2.091",
+     "m30": "2.573",
+     "h1": "2.605",
+     "h6": "-3.25",
+     "h24": "5.59"
+    },
+    "volume_usd": {
+     "m5": "899.586876331",
+     "m15": "10601.6986311928",
+     "m30": "19176.1757343033",
+     "h1": "34196.8950415168",
+     "h6": "197866.242975072",
+     "h24": "1210274.59805339"
+    },
+    "transactions": {
+     "m5": {
+      "buys": 11,
+      "sells": 4,
+      "buyers": 10,
+      "sellers": 4,
+      "unique_traders": 13
+     },
+     "m15": {
+      "buys": 24,
+      "sells": 50,
+      "buyers": 21,
+      "sellers": 33,
+      "unique_traders": 50
+     },
+     "m30": {
+      "buys": 45,
+      "sells": 79,
+      "buyers": 35,
+      "sellers": 48,
+      "unique_traders": 74
+     },
+     "h1": {
+      "buys": 95,
+      "sells": 118,
+      "buyers": 66,
+      "sellers": 69,
+      "unique_traders": 118
+     },
+     "h6": {
+      "buys": 809,
+      "sells": 661,
+      "buyers": 332,
+      "sellers": 304,
+      "unique_traders": 507
+     },
+     "h24": {
+      "buys": 4023,
+      "sells": 3931,
+      "buyers": 1144,
+      "sellers": 1038,
+      "unique_traders": 1580
+     }
+    },
+    "reserve_in_usd": "684679.712"
+   }
+  },
+  {
+   "id": "solana_zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+   "type": "pool",
+   "attributes": {
+    "name": "STONK / SOL",
+    "base_token_price_usd": "0.0441295523468357850867168231829142482065368274251134286588094",
+    "price_change_percentage": {
+     "m5": "-2.075",
+     "m15": "-0.785",
+     "m30": "-0.343",
+     "h1": "-1.932",
+     "h6": "-23.713",
+     "h24": "-24.297"
+    },
+    "volume_usd": {
+     "m5": "16442.7613542142",
+     "m15": "24751.3481676068",
+     "m30": "77722.7525970179",
+     "h1": "198427.905854636",
+     "h6": "990965.759829756",
+     "h24": "2655833.61282744"
+    },
+    "transactions": {
+     "m5": {
+      "buys": 121,
+      "sells": 83,
+      "buyers": 81,
+      "sellers": 56,
+      "unique_traders": 120
+     },
+     "m15": {
+      "buys": 166,
+      "sells": 186,
+      "buyers": 111,
+      "sellers": 103,
+      "unique_traders": 175
+     },
+     "m30": {
+      "buys": 315,
+      "sells": 385,
+      "buyers": 210,
+      "sellers": 194,
+      "unique_traders": 307
+     },
+     "h1": {
+      "buys": 912,
+      "sells": 582,
+      "buyers": 364,
+      "sellers": 283,
+      "unique_traders": 506
+     },
+     "h6": {
+      "buys": 4194,
+      "sells": 2879,
+      "buyers": 1051,
+      "sellers": 983,
+      "unique_traders": 1535
+     },
+     "h24": {
+      "buys": 13566,
+      "sells": 11141,
+      "buyers": 3552,
+      "sellers": 3679,
+      "unique_traders": 5128
+     }
+    },
+    "reserve_in_usd": "499174.6492"
+   }
+  },
+  {
+   "id": "solana_EsghL3sRhB8GjgjPV2Jv5hfmYjY5VskBR6s9Kf1pkLmR",
+   "type": "pool",
+   "attributes": {
+    "name": "Jordglob / SOL",
+    "base_token_price_usd": "0.0000331518525569257328074374061001505902396588834322330366158428688",
+    "price_change_percentage": {
+     "m5": "-0.415",
+     "m15": "-0.491",
+     "m30": "0.726",
+     "h1": "-4.496",
+     "h6": "-61.151",
+     "h24": "12.862"
+    },
+    "volume_usd": {
+     "m5": "97.8404864978",
+     "m15": "579.1761365894",
+     "m30": "3278.6319901263",
+     "h1": "8488.8341530192",
+     "h6": "87778.6728726941",
+     "h24": "3592473.30215075"
+    },
+    "transactions": {
+     "m5": {
+      "buys": 8,
+      "sells": 6,
+      "buyers": 6,
+      "sellers": 6,
+      "unique_traders": 12
+     },
+     "m15": {
+      "buys": 24,
+      "sells": 22,
+      "buyers": 21,
+      "sellers": 22,
+      "unique_traders": 39
+     },
+     "m30": {
+      "buys": 109,
+      "sells": 55,
+      "buyers": 60,
+      "sellers": 47,
+      "unique_traders": 92
+     },
+     "h1": {
+      "buys": 239,
+      "sells": 116,
+      "buyers": 137,
+      "sellers": 95,
+      "unique_traders": 190
+     },
+     "h6": {
+      "buys": 2377,
+      "sells": 1499,
+      "buyers": 826,
+      "sellers": 842,
+      "unique_traders": 1225
+     },
+     "h24": {
+      "buys": 67188,
+      "sells": 37435,
+      "buyers": 10899,
+      "sellers": 8942,
+      "unique_traders": 12054
+     }
+    },
+    "reserve_in_usd": "13313.8704"
+   }
+  },
+  {
+   "id": "solana_8P3j8nWHiiHN1dNM1fj4qEzET9WbjXDHDgN6z6qnWvEP",
+   "type": "pool",
+   "attributes": {
+    "name": "OPCAT / WBTC",
+    "base_token_price_usd": "0.000131621346262153176590161102321133975768854936359713531590954728",
+    "price_change_percentage": {
+     "m5": "11.111",
+     "m15": "-9.37",
+     "m30": "-8.455",
+     "h1": "15.595",
+     "h6": "-12.407",
+     "h24": "240.984"
+    },
+    "volume_usd": {
+     "m5": "868.4812160203",
+     "m15": "3029.846509114",
+     "m30": "6906.0567903019",
+     "h1": "15781.98211126",
+     "h6": "103850.364672459",
+     "h24": "2076896.65860629"
+    },
+    "transactions": {
+     "m5": {
+      "buys": 13,
+      "sells": 5,
+      "buyers": 8,
+      "sellers": 5,
+      "unique_traders": 13
+     },
+     "m15": {
+      "buys": 32,
+      "sells": 27,
+      "buyers": 23,
+      "sellers": 24,
+      "unique_traders": 44
+     },
+     "m30": {
+      "buys": 63,
+      "sells": 49,
+      "buyers": 43,
+      "sellers": 45,
+      "unique_traders": 75
+     },
+     "h1": {
+      "buys": 123,
+      "sells": 146,
+      "buyers": 81,
+      "sellers": 112,
+      "unique_traders": 159
+     },
+     "h6": {
+      "buys": 1064,
+      "sells": 1030,
+      "buyers": 473,
+      "sellers": 516,
+      "unique_traders": 735
+     },
+     "h24": {
+      "buys": 22477,
+      "sells": 19137,
+      "buyers": 5637,
+      "sellers": 5026,
+      "unique_traders": 6236
+     }
+    },
+    "reserve_in_usd": "32504.1815"
+   }
+  },
+  {
+   "id": "solana_2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
+   "type": "pool",
+   "attributes": {
+    "name": "ZEC / SOL",
+    "base_token_price_usd": "936.20507783216363845469230115073380701871943",
+    "price_change_percentage": {
+     "m5": "-0.564",
+     "m15": "-0.502",
+     "m30": "-1.609",
+     "h1": "-0.331",
+     "h6": "0.316",
+     "h24": "4.197"
+    },
+    "volume_usd": {
+     "m5": "64204.0423822198",
+     "m15": "157596.180275061",
+     "m30": "442967.763217553",
+     "h1": "979642.283732918",
+     "h6": "5716182.48701613",
+     "h24": "21156899.9997478"
+    },
+    "transactions": {
+     "m5": {
+      "buys": 63,
+      "sells": 123,
+      "buyers": 42,
+      "sellers": 47,
+      "unique_traders": 64
+     },
+     "m15": {
+      "buys": 252,
+      "sells": 250,
+      "buyers": 104,
+      "sellers": 70,
+      "unique_traders": 135
+     },
+     "m30": {
+      "buys": 489,
+      "sells": 735,
+      "buyers": 164,
+      "sellers": 145,
+      "unique_traders": 238
+     },
+     "h1": {
+      "buys": 1260,
+      "sells": 1377,
+      "buyers": 265,
+      "sellers": 294,
+      "unique_traders": 422
+     },
+     "h6": {
+      "buys": 12484,
+      "sells": 9270,
+      "buyers": 2560,
+      "sellers": 2284,
+      "unique_traders": 3012
+     },
+     "h24": {
+      "buys": 29019,
+      "sells": 28816,
+      "buyers": 3976,
+      "sellers": 4136,
+      "unique_traders": 5259
+     }
+    },
+    "reserve_in_usd": "3497514.3125"
+   }
+  },
+  {
+   "id": "solana_B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX",
+   "type": "pool",
+   "attributes": {
+    "name": "ACT / SOL",
+    "base_token_price_usd": "0.007910542212312142775832672891432724354077672",
+    "price_change_percentage": {
+     "m5": "1.744",
+     "m15": "1.318",
+     "m30": "3.676",
+     "h1": "5.463",
+     "h6": "4.435",
+     "h24": "21.974"
+    },
+    "volume_usd": {
+     "m5": "6170.3563388632",
+     "m15": "18700.012866116",
+     "m30": "36229.3263430839",
+     "h1": "47074.6904924728",
+     "h6": "239693.736189402",
+     "h24": "1327813.9523945"
+    },
+    "transactions": {
+     "m5": {
+      "buys": 49,
+      "sells": 24,
+      "buyers": 11,
+      "sellers": 7,
+      "unique_traders": 17
+     },
+     "m15": {
+      "buys": 108,
+      "sells": 148,
+      "buyers": 16,
+      "sellers": 22,
+      "unique_traders": 28
+     },
+     "m30": {
+      "buys": 274,
+      "sells": 277,
+      "buyers": 26,
+      "sellers": 31,
+      "unique_traders": 45
+     },
+     "h1": {
+      "buys": 422,
+      "sells": 353,
+      "buyers": 29,
+      "sellers": 34,
+      "unique_traders": 50
+     },
+     "h6": {
+      "buys": 1957,
+      "sells": 1925,
+      "buyers": 74,
+      "sellers": 72,
+      "unique_traders": 102
+     },
+     "h24": {
+      "buys": 8120,
+      "sells": 8365,
+      "buyers": 230,
+      "sellers": 264,
+      "unique_traders": 344
+     }
+    },
+    "reserve_in_usd": "1008458.9055"
+   }
+  },
+  {
+   "id": "solana_Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
+   "type": "pool",
+   "attributes": {
+    "name": "mihao / SOL",
+    "base_token_price_usd": "0.00316137157259761649253169962968744828519986711543066407304801165",
+    "price_change_percentage": {
+     "m5": "-0.394",
+     "m15": "1.413",
+     "m30": "2.613",
+     "h1": "2.784",
+     "h6": "-5.51",
+     "h24": "-8.634"
+    },
+    "volume_usd": {
+     "m5": "285.7001630154",
+     "m15": "2568.6675633613",
+     "m30": "5821.1219535412",
+     "h1": "13802.0245536189",
+     "h6": "114680.513123263",
+     "h24": "558385.630482235"
+    },
+    "transactions": {
+     "m5": {
+      "buys": 3,
+      "sells": 9,
+      "buyers": 3,
+      "sellers": 7,
+      "unique_traders": 8
+     },
+     "m15": {
+      "buys": 24,
+      "sells": 53,
+      "buyers": 14,
+      "sellers": 41,
+      "unique_traders": 51
+     },
+     "m30": {
+      "buys": 68,
+      "sells": 67,
+      "buyers": 43,
+      "sellers": 50,
+      "unique_traders": 84
+     },
+     "h1": {
+      "buys": 140,
+      "sells": 117,
+      "buyers": 78,
+      "sellers": 76,
+      "unique_traders": 143
+     },
+     "h6": {
+      "buys": 1032,
+      "sells": 715,
+      "buyers": 424,
+      "sellers": 402,
+      "unique_traders": 694
+     },
+     "h24": {
+      "buys": 4132,
+      "sells": 2761,
+      "buyers": 1251,
+      "sellers": 1165,
+      "unique_traders": 1868
+     }
+    },
+    "reserve_in_usd": "215968.9639"
+   }
+  },
+  {
+   "id": "solana_3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+   "type": "pool",
+   "attributes": {
+    "name": "TRUMP / USDC",
+    "base_token_price_usd": "0.78083879738420960326123299893636093627808008464160988506952084",
+    "price_change_percentage": {
+     "m5": "-0.481",
+     "m15": "-0.384",
+     "m30": "-0.68",
+     "h1": "-0.985",
+     "h6": "-5.031",
+     "h24": "-2.249"
+    },
+    "volume_usd": {
+     "m5": "4278.2209830608",
+     "m15": "15931.3334044726",
+     "m30": "46922.9267531904",
+     "h1": "154939.437135159",
+     "h6": "895180.179406329",
+     "h24": "3347503.41434286"
+    },
+    "transactions": {
+     "m5": {
+      "buys": 0,
+      "sells": 19,
+      "buyers": 0,
+      "sellers": 6,
+      "unique_traders": 6
+     },
+     "m15": {
+      "buys": 21,
+      "sells": 32,
+      "buyers": 6,
+      "sellers": 11,
+      "unique_traders": 13
+     },
+     "m30": {
+      "buys": 53,
+      "sells": 86,
+      "buyers": 13,
+      "sellers": 23,
+      "unique_traders": 28
+     },
+     "h1": {
+      "buys": 180,
+      "sells": 225,
+      "buyers": 31,
+      "sellers": 44,
+      "unique_traders": 57
+     },
+     "h6": {
+      "buys": 1245,
+      "sells": 1250,
+      "buyers": 122,
+      "sellers": 122,
+      "unique_traders": 189
+     },
+     "h24": {
+      "buys": 4890,
+      "sells": 5095,
+      "buyers": 276,
+      "sellers": 265,
+      "unique_traders": 453
+     }
+    },
+    "reserve_in_usd": "3259420.1927"
+   }
+  }
+ ]
+}
